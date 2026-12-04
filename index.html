@@ -1,0 +1,379 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>KORE System | Ventas, citas, caja y deudas con inteligencia artificial</title>
+    <link rel="icon" href="imagenes/logo.png?v=2">
+    <!-- ?v=6: si cambias estilos.css, sube el número para que el navegador baje la versión nueva -->
+    <link rel="stylesheet" href="estilos.css?v=6">
+</head>
+<body>
+    <!-- MENÚ -->
+    <header id="barra">
+        <a href="#inicio" class="logo">
+            <img src="imagenes/logo.png?v=2" alt="">
+            <span>KORE System</span>
+        </a>
+        <nav>
+            <a href="#funciones">Funciones</a>
+            <a href="#ia">IA</a>
+            <a href="#pantallas">Así se ve</a>
+            <a href="#adapta">Se adapta</a>
+            <a href="#contacto">Contacto</a>
+        </nav>
+        <div class="botones-barra">
+            <button type="button" class="boton boton-borde" onclick="avisoIngresar()">Ingresar</button>
+            <!-- DEMO baja a las dos demos (barbería y consultorio); cada una abre su login en otra pestaña -->
+            <a href="#demo" class="boton">DEMO</a>
+        </div>
+    </header>
+
+    <!-- PORTADA -->
+    <section class="portada" id="inicio">
+        <div class="portada-texto">
+            <p class="etiqueta">Ventas · Citas · Caja · Deudas · IA</p>
+            <h1>KORE System</h1>
+            <p class="lema">Un sistema que se adapta a cualquier negocio.</p>
+            <p>Registra tus ventas, agenda tus citas y lleva el control de tu caja y de tus deudas desde el celular o la computadora.
+               Y pregúntale a la inteligencia artificial cómo va tu negocio: te contesta con tus propios números.</p>
+            <div class="botones">
+                <a href="#demo" class="boton">Probar la DEMO</a>
+                <a href="#funciones" class="boton boton-borde">Ver funciones</a>
+            </div>
+        </div>
+        <div class="telefonos">
+            <div class="telefono">
+                <img src="imagenes/capturas/reportes.png?v=3" alt="Pantalla de Reportes de KORE System" width="780" height="1688">
+            </div>
+            <div class="telefono">
+                <img src="imagenes/capturas/ia-chat.png?v=3" alt="El asistente con IA respondiendo qué servicio ha crecido" width="780" height="1688">
+            </div>
+        </div>
+    </section>
+
+    <!-- FUNCIONES (las 6 secciones del sistema) -->
+    <section class="funciones" id="funciones">
+        <h2 class="titulo">Todo tu negocio en un solo lugar</h2>
+        <p class="subtitulo">Seis secciones que se conectan entre sí.</p>
+
+        <div class="tarjetas">
+            <div class="tarjeta">
+                <span class="circulo">
+                    <svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"/><path d="M8 12h8"/><path d="M12 8v8"/></svg>
+                </span>
+                <h3>Registrar ventas</h3>
+                <p>Tocas el servicio que hiciste, eliges la forma de pago y listo. Si queda fiado, la deuda se crea sola. Con historial de los días anteriores.</p>
+            </div>
+            <div class="tarjeta">
+                <span class="circulo">
+                    <svg viewBox="0 0 24 24"><circle cx="6" cy="6" r="3"/><path d="M8.12 8.12 12 12"/><path d="M20 4 8.12 15.88"/><circle cx="6" cy="18" r="3"/><path d="M14.8 14.8 20 20"/></svg>
+                </span>
+                <h3>Servicios</h3>
+                <p>Tu lista de servicios con duración y precio. Cada uno tiene su dibujo para encontrarlo rápido.</p>
+            </div>
+            <div class="tarjeta">
+                <span class="circulo">
+                    <svg viewBox="0 0 24 24"><path d="M3 3v16a2 2 0 0 0 2 2h16"/><path d="M18 17V9"/><path d="M13 17V5"/><path d="M8 17v-3"/></svg>
+                </span>
+                <h3>Reportes</h3>
+                <p>Total vendido, clientes atendidos, ticket promedio, servicios más realizados y ventas por forma de pago.</p>
+            </div>
+            <div class="tarjeta">
+                <span class="circulo">
+                    <svg viewBox="0 0 24 24"><path d="M8 2v4"/><path d="M16 2v4"/><rect width="18" height="18" x="3" y="4" rx="2"/><path d="M3 10h18"/></svg>
+                </span>
+                <h3>Citas</h3>
+                <p>Calendario del mes, citas con varios servicios, aviso si dos quedan a la misma hora, Google Calendar y dictado por voz con IA.</p>
+            </div>
+            <div class="tarjeta">
+                <span class="circulo">
+                    <svg viewBox="0 0 24 24"><path d="M19 7V4a1 1 0 0 0-1-1H5a2 2 0 0 0 0 4h15a1 1 0 0 1 1 1v4h-3a2 2 0 0 0 0 4h3a1 1 0 0 0 1-1v-2a1 1 0 0 0-1-1"/><path d="M3 5v14a2 2 0 0 0 2 2h15a1 1 0 0 0 1-1v-4"/></svg>
+                </span>
+                <h3>Caja</h3>
+                <p>Dinero en caja, gastos, ingresos extra y una bitácora para tus notas.</p>
+            </div>
+            <div class="tarjeta">
+                <span class="circulo">
+                    <svg viewBox="0 0 24 24"><path d="M11 15h2a2 2 0 1 0 0-4h-3c-.6 0-1.1.2-1.4.6L3 17"/><path d="m7 21 1.6-1.4c.3-.4.8-.6 1.4-.6h4c1.1 0 2.1-.4 2.8-1.2l4.6-4.4a2 2 0 0 0-2.75-2.91l-4.2 3.9"/><path d="m2 16 6 6"/><circle cx="16" cy="9" r="2.9"/><circle cx="6" cy="5" r="3"/></svg>
+                </span>
+                <h3>Deudas</h3>
+                <p>Lo que te deben (fiados y préstamos) y lo que tú debes (proveedores, renta...), con sus abonos y recordatorios de cobro con IA.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- INTELIGENCIA ARTIFICIAL -->
+    <section class="ia" id="ia">
+        <div class="ia-contenido">
+            <div class="ia-texto">
+                <p class="etiqueta">Inteligencia artificial</p>
+                <h2 class="titulo izquierda">Pregúntale a tu negocio</h2>
+                <p class="ia-intro">KORE System trae un asistente con inteligencia artificial que conoce tus ventas, citas, caja y deudas.
+                    Le preguntas como a una persona y te contesta con tus números.</p>
+
+                <div class="lista-ia">
+                    <div class="punto-ia">
+                        <span class="circulo circulo-ia">
+                            <svg viewBox="0 0 24 24"><path d="M9.937 15.5A2 2 0 0 0 8.5 14.063l-6.135-1.582a.5.5 0 0 1 0-.962L8.5 9.936A2 2 0 0 0 9.937 8.5l1.582-6.135a.5.5 0 0 1 .963 0L14.063 8.5A2 2 0 0 0 15.5 9.937l6.135 1.581a.5.5 0 0 1 0 .964L15.5 14.063a2 2 0 0 0-1.437 1.437l-1.582 6.135a.5.5 0 0 1-.963 0z"/><path d="M20 3v4"/><path d="M22 5h-4"/></svg>
+                        </span>
+                        <div>
+                            <h3>Asistente en todas las pantallas</h3>
+                            <p>Toca la bolita ✦ y pregunta cuánto vendiste, qué servicio está creciendo o qué clientes ya no regresan.
+                               También dile "registra 2 cortes de cabello" o "abona 1,200 a la deuda a meses" y te lo deja listo para confirmar.</p>
+                        </div>
+                    </div>
+                    <div class="punto-ia">
+                        <span class="circulo circulo-ia">
+                            <svg viewBox="0 0 24 24"><path d="M12 2a3 3 0 0 0-3 3v7a3 3 0 0 0 6 0V5a3 3 0 0 0-3-3Z"/><path d="M19 10v2a7 7 0 0 1-14 0v-2"/><line x1="12" x2="12" y1="19" y2="22"/></svg>
+                        </span>
+                        <div>
+                            <h3>Agenda citas dictando</h3>
+                            <p>Dices "cita para Juan y su hijo, corte y corte infantil, el viernes a las 4" y la cita se llena sola con sus servicios. Tú la revisas y la guardas.</p>
+                        </div>
+                    </div>
+                    <div class="punto-ia">
+                        <span class="circulo circulo-ia">
+                            <svg viewBox="0 0 24 24"><path d="M7.9 20A9 9 0 1 0 4 16.1L2 22Z"/></svg>
+                        </span>
+                        <div>
+                            <h3>Recordatorios de cobro</h3>
+                            <p>Escribe un mensaje amable de WhatsApp para recordarle a un cliente lo que debe, con el monto exacto. Lo puedes cambiar, copiar o abrir en WhatsApp.</p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Preguntas de ejemplo (todas se probaron con el asistente de la demo) -->
+                <p class="negrita-ia">Puedes preguntarle cosas como:</p>
+                <div class="preguntas-ia">
+                    <span>¿Cuánto vendí este mes?</span>
+                    <span>¿Qué día vendo más?</span>
+                    <span>¿Qué servicio ha crecido?</span>
+                    <span>¿Qué clientes ya no regresan?</span>
+                    <span>¿Quién me debe y desde cuándo?</span>
+                    <span>Dame un consejo para vender más</span>
+                </div>
+            </div>
+
+            <div class="telefonos">
+                <div class="telefono">
+                    <img src="imagenes/capturas/ia-chat.png?v=3" alt="El asistente respondiendo qué servicio ha crecido en las últimas semanas" width="780" height="1688" loading="lazy">
+                </div>
+                <div class="telefono">
+                    <img src="imagenes/capturas/ia-recordatorio.png?v=3" alt="Recordatorio de cobro escrito con IA" width="780" height="1688" loading="lazy">
+                </div>
+            </div>
+        </div>
+
+        <!-- Lo que da confianza -->
+        <ul class="confianza">
+            <li><strong>Con tus números reales.</strong> Consulta tus datos antes de responder; no inventa cifras.</li>
+            <li><strong>Tú confirmas.</strong> El asistente prepara ventas y abonos, pero nada se guarda hasta que tocas Confirmar. No borra nada.</li>
+            <li><strong>Tú decides.</strong> Las citas dictadas y los mensajes se revisan antes de guardar o enviar.</li>
+        </ul>
+    </section>
+
+    <!-- ASÍ SE VE (capturas de las dos demos) -->
+    <section class="pantallas" id="pantallas">
+        <h2 class="titulo">Así se ve</h2>
+        <p class="subtitulo">Pantallas de dos negocios de ejemplo: una barbería y un consultorio dental.</p>
+
+        <h3 class="galeria-negocio"><img src="imagenes/demos/barberia.svg?v=1" alt="" width="36" height="36" loading="lazy"> Barbería Sami's</h3>
+        <div class="galeria">
+            <div>
+                <div class="telefono">
+                    <img src="imagenes/capturas/registrar.png?v=3" alt="Registrar un servicio" width="780" height="1688" loading="lazy">
+                </div>
+                <p>Registrar</p>
+            </div>
+            <div>
+                <div class="telefono">
+                    <img src="imagenes/capturas/reportes.png?v=3" alt="Reportes de ventas" width="780" height="1688" loading="lazy">
+                </div>
+                <p>Reportes</p>
+            </div>
+            <div>
+                <div class="telefono">
+                    <img src="imagenes/capturas/citas.png?v=3" alt="Calendario de citas" width="780" height="1688" loading="lazy">
+                </div>
+                <p>Citas</p>
+            </div>
+            <div>
+                <div class="telefono">
+                    <img src="imagenes/capturas/caja.png?v=3" alt="Dinero en caja" width="780" height="1688" loading="lazy">
+                </div>
+                <p>Caja</p>
+            </div>
+            <div>
+                <div class="telefono">
+                    <img src="imagenes/capturas/ia-chat.png?v=3" alt="Asistente con IA" width="780" height="1688" loading="lazy">
+                </div>
+                <p>Asistente con IA</p>
+            </div>
+            <div>
+                <div class="telefono">
+                    <img src="imagenes/capturas/ia-recordatorio.png?v=3" alt="Recordatorio de cobro con IA" width="780" height="1688" loading="lazy">
+                </div>
+                <p>Recordatorio con IA</p>
+            </div>
+        </div>
+
+        <h3 class="galeria-negocio"><img src="imagenes/demos/dentista.svg?v=1" alt="" width="36" height="36" loading="lazy"> Clínica Dental Sonríe</h3>
+        <div class="galeria">
+            <div>
+                <div class="telefono">
+                    <img src="imagenes/capturas/dentista-registrar.png?v=1" alt="Registrar un tratamiento en el consultorio" width="780" height="1688" loading="lazy">
+                </div>
+                <p>Registrar</p>
+            </div>
+            <div>
+                <div class="telefono">
+                    <img src="imagenes/capturas/dentista-citas.png?v=1" alt="Citas de los pacientes del consultorio" width="780" height="1688" loading="lazy">
+                </div>
+                <p>Citas</p>
+            </div>
+            <div>
+                <div class="telefono">
+                    <img src="imagenes/capturas/dentista-ia-chat.png?v=1" alt="El asistente diciendo qué pacientes de ortodoncia van atrasados" width="780" height="1688" loading="lazy">
+                </div>
+                <p>Asistente con IA</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- CÓMO SE CONECTA TODO -->
+    <section class="pasos">
+        <h2 class="titulo">Todo se conecta solo</h2>
+
+        <div class="lista-pasos">
+            <div class="paso">
+                <span class="numero">01</span>
+                <h3>Registras el servicio</h3>
+                <p>Eliges qué se hizo y cómo pagó el cliente. Si pagó con efectivo, tarjeta o transferencia, el dinero entra a Caja.</p>
+            </div>
+            <div class="paso">
+                <span class="numero">02</span>
+                <h3>Si queda fiado, se anota</h3>
+                <p>Se crea la deuda en Por cobrar. Cuando el cliente abona, ese dinero entra a Caja.</p>
+            </div>
+            <div class="paso">
+                <span class="numero">03</span>
+                <h3>Los reportes se hacen solos</h3>
+                <p>Cada venta guarda el precio de ese día, así que si después cambias un precio tus reportes no cambian.</p>
+            </div>
+            <div class="paso">
+                <span class="numero">04</span>
+                <h3>La IA te ayuda a decidir</h3>
+                <p>Con todo eso, el asistente te dice qué se vende más, qué día conviene una promoción y a quién le falta pagar.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- SE ADAPTA A TU NEGOCIO -->
+    <section class="adapta" id="adapta">
+        <div>
+            <h2 class="titulo izquierda">Se adapta a tu negocio</h2>
+            <p>KORE System es como una página en blanco: se ajusta a lo que necesite cada negocio.</p>
+            <ul class="lista-check">
+                <li>El nombre de tu negocio, tu logo y tus formas de pago.</li>
+                <li>Los colores, la letra y las palabras de tu negocio (servicios o tratamientos, clientes o pacientes).</li>
+                <li>Tus datos aparte: cada negocio tiene su propia base de datos y su propio acceso.</li>
+                <li>Funciona en celular y en computadora, y se puede instalar en el celular como app.</li>
+                <li>Inteligencia artificial con Gemini (Google) o Claude (Anthropic).</li>
+            </ul>
+        </div>
+        <img src="imagenes/logo.png?v=2" alt="Logo de KORE System" class="adapta-logo" width="512" height="512" loading="lazy">
+    </section>
+
+    <!-- INVITACIÓN A LAS DEMOS: dos negocios de ejemplo con el mismo sistema -->
+    <section class="banda-demo" id="demo">
+        <h2>Pruébalo con una demo</h2>
+        <p>Elige uno de los dos negocios de ejemplo. Es el mismo sistema, con sus propios colores, logo, palabras y datos de prueba.</p>
+
+        <div class="demos">
+            <!-- Los datos para entrar son los de nuevo-proyecto/configuracion.php -->
+            <div class="demo-tarjeta barberia">
+                <img src="imagenes/demos/barberia.svg?v=1" alt="" width="88" height="88" loading="lazy">
+                <h3>Barbería Sami's</h3>
+                <p class="demo-descripcion">Una barbería clásica: cortes, barba, fiados y citas.</p>
+                <div class="demo-credenciales">
+                    <p>Usuario: <strong>Barberia</strong></p>
+                    <p>Contraseña: <strong>Barberia123</strong></p>
+                </div>
+                <a href="../nuevo-proyecto/login.php" class="boton boton-ancho" target="_blank" rel="noopener">Entrar a la demo<span class="solo-lector"> de la barbería</span></a>
+            </div>
+
+            <!-- Los datos para entrar son los de demo-dentista/configuracion.php -->
+            <div class="demo-tarjeta dentista">
+                <img src="imagenes/demos/dentista.svg?v=1" alt="" width="88" height="88" loading="lazy">
+                <h3>Clínica Dental Sonríe</h3>
+                <p class="demo-descripcion">Un consultorio dental: tratamientos, ortodoncia a pagos y citas.</p>
+                <div class="demo-credenciales">
+                    <p>Usuario: <strong>Dentista</strong></p>
+                    <p>Contraseña: <strong>Dentista123</strong></p>
+                </div>
+                <a href="../demo-dentista/login.php" class="boton boton-ancho" target="_blank" rel="noopener">Entrar a la demo<span class="solo-lector"> del consultorio dental</span></a>
+            </div>
+        </div>
+
+        <p class="nota-app">No tienes que copiar los datos: al entrar está el botón «Escribirlos por mí».
+            Adentro toca la bolita ✦ y pregúntale algo al asistente. En el celular puedes agregar cada demo a tu pantalla de inicio y usarla como app.</p>
+    </section>
+
+    <!-- CONTACTO -->
+    <section class="contacto" id="contacto">
+        <h2 class="titulo">Contacto</h2>
+        <p class="subtitulo">¿Quieres KORE System para tu negocio? Escríbenos.</p>
+        <div class="datos-contacto">
+            <p><strong>WhatsApp:</strong> <a href="https://wa.me/527531200169" target="_blank">753 120 0169</a></p>
+            <p><strong>Correo:</strong> <a href="mailto:miguelitroxacc@gmail.com">miguelitroxacc@gmail.com</a></p>
+            <a href="https://wa.me/527531200169" class="boton" target="_blank">Escríbenos por WhatsApp</a>
+        </div>
+    </section>
+
+    <!-- PIE DE PÁGINA -->
+    <footer>
+        <!-- El logo va sobre un cuadrito blanco para que se vea bien en el fondo oscuro -->
+        <img src="imagenes/logo.png?v=2" alt="KORE System" class="pie-logo">
+        <p class="pie-nombre">KORE System</p>
+
+        <!-- Escuela y ciudad (la dirección abre Google Maps) -->
+        <div class="pie-lugar">
+            <p class="pie-escuela">Instituto Tecnológico de Morelia</p>
+            <a href="https://www.google.com/maps/search/?api=1&amp;query=Instituto+Tecnol%C3%B3gico+de+Morelia" class="pie-direccion" target="_blank">
+                <svg viewBox="0 0 24 24"><path d="M20 10c0 4.993-5.539 10.193-7.399 11.799a1 1 0 0 1-1.202 0C9.539 20.193 4 14.993 4 10a8 8 0 0 1 16 0"/><circle cx="12" cy="10" r="3"/></svg>
+                Avenida Tecnológico 1500, 58120 Morelia, Michoacán de Ocampo
+            </a>
+        </div>
+
+        <p class="derechos">© 2026 KORE System · Morelia, Michoacán</p>
+    </footer>
+
+    <!-- Aviso de "Próximamente" del botón Ingresar -->
+    <p class="aviso" id="aviso" hidden>Muy pronto podrás ingresar con la cuenta de tu negocio.</p>
+
+    <script>
+        // Le pone fondo al menú cuando bajas
+        window.addEventListener("scroll", function () {
+            let barra = document.getElementById("barra");
+            if (window.scrollY > 50) {
+                barra.classList.add("con-fondo");
+            } else {
+                barra.classList.remove("con-fondo");
+            }
+        });
+
+        // BOTÓN INGRESAR: todavía no funciona, solo avisa que viene pronto
+        let temporizador = null;
+
+        function avisoIngresar() {
+            let aviso = document.getElementById("aviso");
+            aviso.hidden = false;
+            clearTimeout(temporizador);
+            temporizador = setTimeout(function () {
+                aviso.hidden = true;
+            }, 3000);
+        }
+    </script>
+</body>
+</html>

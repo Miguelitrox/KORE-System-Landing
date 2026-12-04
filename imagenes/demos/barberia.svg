@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120">
+  <!-- LOGO DE BARBERÍA SAMI'S: emblema redondo, doble aro dorado, tijeras y bigote -->
+  <circle cx="60" cy="60" r="59" fill="#1C1C1E"/>
+  <circle cx="60" cy="60" r="53" fill="none" stroke="#C9A45C" stroke-width="2.2"/>
+  <circle cx="60" cy="60" r="48.5" fill="none" stroke="#C9A45C" stroke-width="0.8"/>
+  <!-- Estrellitas a los lados -->
+  <path d="M14 60l2.2-1.6L18.4 60l-2.2 1.6z" fill="#C9A45C"/>
+  <path d="M101.6 60l2.2-1.6L106 60l-2.2 1.6z" fill="#C9A45C"/>
+  <!-- Tijeras (mismo dibujo que el ícono del sistema) -->
+  <g transform="translate(43 25) scale(1.45)" fill="none" stroke="#E8CF94" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+    <circle cx="6" cy="6" r="3"/><path d="M8.12 8.12 12 12"/><path d="M20 4 8.12 15.88"/><circle cx="6" cy="18" r="3"/><path d="M14.8 14.8 20 20"/>
+  </g>
+  <!-- Bigote -->
+  <g transform="translate(30 63) scale(0.6)" fill="#E8CF94">
+    <path d="M50 16 C56 8, 70 8, 80 16 C86 21, 92 20, 96 12 C98 24, 88 34, 76 30 C66 27, 58 24, 50 28 Z"/>
+    <path d="M50 16 C44 8, 30 8, 20 16 C14 21, 8 20, 4 12 C2 24, 12 34, 24 30 C34 27, 42 24, 50 28 Z"/>
+  </g>
+  <!-- Rayita del poste de barbería abajo -->
+  <rect x="44" y="90" width="32" height="4" rx="2" fill="#C8102E"/>
+  <rect x="52" y="90" width="8" height="4" fill="#FFFFFF"/>
+  <rect x="60" y="90" width="8" height="4" fill="#1D4E89"/>
+</svg>

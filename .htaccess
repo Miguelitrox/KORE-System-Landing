@@ -1,0 +1,10 @@
+# CONFIGURACIÓN DE APACHE PARA LA PÁGINA DE KORE SYSTEM
+
+# Que el navegador siempre pregunte si hay una versión nueva de la página, los estilos y las imágenes
+# (así se ven los cambios, como el logo o las capturas nuevas, sin tener que presionar Ctrl + F5).
+# Si no cambió nada, Apache le contesta "sigue igual" y no se vuelve a descargar.
+<IfModule mod_headers.c>
+    <FilesMatch "\.(html|css|js|png)$">
+        Header set Cache-Control "no-cache"
+    </FilesMatch>
+</IfModule>
