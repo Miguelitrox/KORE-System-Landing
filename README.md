@@ -9,8 +9,11 @@ Está hecha con **HTML y CSS** (sin librerías).
 - **En tu computadora:** abre XAMPP, presiona **Start** en **Apache** y entra a <http://localhost/kore-system/>.
 
 Vercel no usa el `.htaccess` (eso es de Apache), pero de todas formas le pide al navegador que revise si hay una versión nueva.
-Los botones **Entrar a la demo** por ahora solo funcionan en la computadora: las demos usan PHP y MySQL, y Vercel no tiene eso.
-Cuando las demos estén en un hosting con PHP, esos botones se cambian a sus direcciones de internet.
+
+Las demos usan PHP y MySQL, que Vercel no tiene, así que están en el hosting **alwaysdata**:
+<https://miguelitrox.alwaysdata.net/nuevo-proyecto/> y <https://miguelitrox.alwaysdata.net/demo-dentista/>.
+Los botones **Entrar a la demo** abren esas direcciones. Si la landing se abre en tu computadora (localhost),
+un pequeño script al final de `index.html` los cambia para que abran las demos de `htdocs` (atributo `data-local`).
 
 ## Las demos
 
@@ -21,7 +24,7 @@ La sección **Pruébalo con una demo** tiene dos negocios de ejemplo. Cada botó
 | Barbería Sami's | `../nuevo-proyecto/` | Barberia / Barberia123 |
 | Clínica Dental Sonríe | `../demo-dentista/` | Dentista / Dentista123 |
 
-Las tres carpetas tienen que estar juntas dentro de `htdocs`, porque los botones usan esas direcciones.
+En tu computadora, las tres carpetas tienen que estar juntas dentro de `htdocs`.
 
 ## Archivos
 

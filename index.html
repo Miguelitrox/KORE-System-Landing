@@ -300,7 +300,8 @@
                     <p>Usuario: <strong>Barberia</strong></p>
                     <p>Contraseña: <strong>Barberia123</strong></p>
                 </div>
-                <a href="../nuevo-proyecto/login.php" class="boton boton-ancho" target="_blank" rel="noopener">Entrar a la demo<span class="solo-lector"> de la barbería</span></a>
+                <!-- href: la demo en internet (alwaysdata). data-local: la de tu computadora (ver el script de abajo) -->
+                <a href="https://miguelitrox.alwaysdata.net/nuevo-proyecto/login.php" data-local="../nuevo-proyecto/login.php" class="boton boton-ancho" target="_blank" rel="noopener">Entrar a la demo<span class="solo-lector"> de la barbería</span></a>
             </div>
 
             <!-- Los datos para entrar son los de demo-dentista/configuracion.php -->
@@ -312,7 +313,7 @@
                     <p>Usuario: <strong>Dentista</strong></p>
                     <p>Contraseña: <strong>Dentista123</strong></p>
                 </div>
-                <a href="../demo-dentista/login.php" class="boton boton-ancho" target="_blank" rel="noopener">Entrar a la demo<span class="solo-lector"> del consultorio dental</span></a>
+                <a href="https://miguelitrox.alwaysdata.net/demo-dentista/login.php" data-local="../demo-dentista/login.php" class="boton boton-ancho" target="_blank" rel="noopener">Entrar a la demo<span class="solo-lector"> del consultorio dental</span></a>
             </div>
         </div>
 
@@ -362,6 +363,17 @@
                 barra.classList.remove("con-fondo");
             }
         });
+
+        // BOTONES DE LAS DEMOS: en internet abren las demos de alwaysdata.
+        // Si la página se abre en tu computadora (localhost o desde el celular en tu red),
+        // abren las de htdocs, que están junto a esta carpeta.
+        let enTuComputadora = location.hostname == "localhost" || location.hostname == "127.0.0.1" || location.hostname.startsWith("192.168.");
+        if (enTuComputadora) {
+            let enlaces = document.querySelectorAll("[data-local]");
+            for (let i = 0; i < enlaces.length; i++) {
+                enlaces[i].href = enlaces[i].dataset.local;
+            }
+        }
 
         // BOTÓN INGRESAR: todavía no funciona, solo avisa que viene pronto
         let temporizador = null;
