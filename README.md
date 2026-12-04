@@ -5,8 +5,12 @@ Está hecha con **HTML y CSS** (sin librerías).
 
 ## Cómo abrirla
 
-1. Abre XAMPP y presiona **Start** en **Apache**.
-2. Entra a <http://localhost/kore-system/>.
+- **En internet:** <https://kore-system-one.vercel.app>. Vercel la publica sola cada vez que se sube un cambio a la rama `main` de este repositorio.
+- **En tu computadora:** abre XAMPP, presiona **Start** en **Apache** y entra a <http://localhost/kore-system/>.
+
+Vercel no usa el `.htaccess` (eso es de Apache), pero de todas formas le pide al navegador que revise si hay una versión nueva.
+Los botones **Entrar a la demo** por ahora solo funcionan en la computadora: las demos usan PHP y MySQL, y Vercel no tiene eso.
+Cuando las demos estén en un hosting con PHP, esos botones se cambian a sus direcciones de internet.
 
 ## Las demos
 
